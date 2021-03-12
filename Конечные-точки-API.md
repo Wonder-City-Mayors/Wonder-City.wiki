@@ -32,10 +32,16 @@
 Файл должен по умолчанию экспортировать объект, содержащий обработчики. Например, так:
 <pre>
 export default {
-  async me(req, res) {
+  async foo(req, res) {
     res.send({
-      foo: 'bar'
+      bar: 'baz'
     });
-  }
+  },
+
+  async qux(req, res) {
+    ...
+  },
+
+  ...
 };
 </pre>
